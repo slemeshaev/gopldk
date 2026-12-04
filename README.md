@@ -59,7 +59,7 @@ Counts are filled in as chapters are completed.
 
 ## Quality bar
 
-Every program in this repository passes the same checks before it is committed — formatting, vetting, building, and a recorded run with real output. The full checklist lives in [docs/CONVENTIONS.md](docs/CONVENTIONS.md).
+Every program in this repository passes the same checks before it is committed — formatting, vetting, building, and a recorded run with real output. The full checklist lives in [docs/CONVENTIONS.md](docs/CONVENTIONS.md), and the plan with the current position is in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## References
 
