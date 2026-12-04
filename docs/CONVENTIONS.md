@@ -63,6 +63,8 @@ Short imperative title
 - What changed and why
 ```
 
+- Working directly on `main` is fine for this repository. One commit a day is the floor, not the target. A branch and a pull request are optional and only worth the overhead when a change is large enough to want a separate review step.
+
 ## Testing
 
 Tests appear from chapter 11, where the book introduces them. After that, earlier exercises get tests retroactively where a test says something the example does not.
